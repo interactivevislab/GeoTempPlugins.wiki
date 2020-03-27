@@ -6,7 +6,7 @@
 * GeoTempVis Plugin
   * To be updated...
 * Руководства
-  * [Подготовка к использованию](https://github.com/interactivevislab/GeoTempPlugins/wiki/Getting-Started)
+  * [Getting-Started](https://github.com/interactivevislab/GeoTempPlugins/wiki/Getting-Started)
   * Работа с GeoTempCore
     * [Работа с GeoTempPostgis](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%BC-GeoTempPostgis)
     * To be updated...
