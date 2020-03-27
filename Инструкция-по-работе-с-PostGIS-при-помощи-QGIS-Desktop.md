@@ -5,7 +5,7 @@
 2.2. В окне Browser выберите правой кнопкой строку Databases и нажите Create->Database
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/Create%20Database.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/CreateDatabase%202.png)
-2.3. Включите поддержку PostGIS (как это сделать, можно прочитать в официальном гайде — https://postgis.net/install/ — возможно, потребуется убрать строчку про CREATE EXTENSION postgis_raster;)
+2.3. Включите поддержку PostGIS (как это сделать, можно прочитать в официальном гайде — https://postgis.net/install/ — возможно, потребуется убрать строчку про `CREATE EXTENSION postgis_raster;`)
 3. Откройте QGIS Desktop. Создайте или загрузите геопривязанный слой мультиполигонов (для примера можно взять слой TestTable.shp, лежащий в папке Documents/Instruction).
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/CreateLayer.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/CreateLayer2.png)
