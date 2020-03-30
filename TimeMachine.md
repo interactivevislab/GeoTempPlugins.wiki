@@ -4,7 +4,7 @@
 
 Ссылка на актуальную пре-альфа версию: [https://yadi.sk/d/qV7SWxEcT3ocTw](https://yadi.sk/d/qV7SWxEcT3ocTw)
 
-Рабочая почта проекта - timemachineitmo@gmail.com
+Пожелания и предложения, а также сообщения об ошибках Вы можете присылать на - timemachineitmo@gmail.com
 
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/TM/1.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/TM/2.png)
