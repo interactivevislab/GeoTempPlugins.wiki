@@ -6,7 +6,7 @@
 
 * Intel Core i7-6800K 3.40 GHz
 * NVIDIA GeForceGTX 1080
-* 64 GB ОЗУ (хотя 32 хватит)
+* 32 GB ОЗУ
 * SSD
 
 Ссылка на актуальную пре-альфа версию: [https://yadi.sk/d/qV7SWxEcT3ocTw](https://yadi.sk/d/qV7SWxEcT3ocTw)
