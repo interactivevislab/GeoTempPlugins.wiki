@@ -28,3 +28,6 @@
 
 # Пример использования
 Данный фреймворк был использован для разработки интерактивного приложения-демонстратора - [TimeMachine](https://github.com/interactivevislab/GeoTempPlugins/wiki/TimeMachine).
+
+# Публикации
+[Список публикаций](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8)
