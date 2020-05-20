@@ -23,7 +23,7 @@
     * [GeoTempCore Plugin](https://github.com/interactivevislab/GeoTempPlugins/wiki/GeoTempCore-Plugin)
       * GeoTempCore Module
       * [GeoTempPostgis Module](https://github.com/interactivevislab/GeoTempPlugins/wiki/GeoTempPostgis-Module)
-    * GeoTempVis Plugin
+    * [GeoTempVis Plugin](https://github.com/interactivevislab/GeoTempPlugins/wiki/GeoTempVis-Plugin)
       * To be updated...
   * [Getting Started](https://github.com/interactivevislab/GeoTempPlugins/wiki/Getting-Started)
   * Manuals by Modules
