@@ -1,5 +1,5 @@
-* Русский
-  * [Описание проекта](https://github.com/interactivevislab/GeoTempPlugins/wiki/Home)
+* [Русский](https://github.com/interactivevislab/GeoTempPlugins/wiki/Home)
+  * [Описание проекта](https://github.com/interactivevislab/GeoTempPlugins/wiki/Общее-описание)
     * [Машина Времени (TimeMachine)](https://github.com/interactivevislab/GeoTempPlugins/wiki/Машина-Времени-(TimeMachine))
   * Плагины и подмодули
     * [Плагин GeoTempCore](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-GeoTempCore)
