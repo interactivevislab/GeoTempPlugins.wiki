@@ -12,7 +12,7 @@ Moreover, base modules extentions allows to create detailed static scenes with 3
 # Project Structure
 The framework consists of several modules that are combined into two independent plugins for Unreal Engine 4. 
 
-**BuildingLoader**, **Foliage**, **Roads**, **Landscape** и **Tiles** modules are presented in **GeoTempVis** plugin and provide ready-to-use components for visualization of different layers of data:
+**BuildingLoader**, **Foliage**, **Roads**, **Landscape** и **Tiles** modules are presented in **GeoTempVis** plugin and provide ready-to-use components for visualization of different layers of data.
 
 **BuildingLoader** module accepts building contours represented by polygons and converts them into volumetric textured buildings. Additional options allow to input roof edges geometry (for old buildings) and enable detailed buildings generation that uses a preset of models for building parts.
 
