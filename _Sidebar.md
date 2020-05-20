@@ -2,10 +2,10 @@
   * [Описание проекта](https://github.com/interactivevislab/GeoTempPlugins/wiki/Home)
     * [Машина Времени (TimeMachine)](https://github.com/interactivevislab/GeoTempPlugins/wiki/Машина-Времени-(TimeMachine))
   * Плагины и подмодули
-    * [GeoTempCore Plugin](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-GeoTempCore)
-      * [GeoTempCore](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F-GeoTempCore)
-      * [GeoTempPostgis](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F-GeoTempPostgis)
-    * [GeoTempVis Plugin](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-GeoTempVis)
+    * [Плагин GeoTempCore](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-GeoTempCore)
+      * [Модуль GeoTempCore](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F-GeoTempCore)
+      * [Модуль GeoTempPostgis](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F-GeoTempPostgis)
+    * [Плагин GeoTempVis](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD-GeoTempVis)
       * To be updated...
   * [Начало работы](https://github.com/interactivevislab/GeoTempPlugins/wiki/Начало-работы)
   * Руководства по модулям
@@ -14,15 +14,15 @@
   * Руководство по пользованию
     * [Загрузка части города](https://github.com/interactivevislab/GeoTempPlugins/wiki/Руководства-по-пользованию.-Загрузка-части-города.)
   * Дополнительные руководства
-    * [работа с PostGIS при помощи QGIS](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-PostGIS-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-QGIS-Desktop)
+    * [Работа с PostGIS при помощи QGIS](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-%D1%81-PostGIS-%D0%BF%D1%80%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-QGIS-Desktop)
   * [Публикации](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8)
 * English
   * [Project Description](https://github.com/interactivevislab/GeoTempPlugins/wiki/Project-Description)
     * [TimeMachine](https://github.com/interactivevislab/GeoTempPlugins/wiki/TimeMachine)
   * Plugins and Submodules
     * GeoTempCore Plugin
-      * GeoTempCore
-      * GeoTempPostgis
+      * GeoTempCore Module
+      * GeoTempPostgis Module
     * GeoTempVis Plugin
       * To be updated...
   * [Getting Started](https://github.com/interactivevislab/GeoTempPlugins/wiki/Getting-Started)
