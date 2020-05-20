@@ -32,5 +32,5 @@
   * User Manuals
     * [Loading a Part of a City](https://github.com/interactivevislab/GeoTempPlugins/wiki/Usage-Manual.-Loading-a-Part-of-a-City.)
   * Additional Manuals
-    * Work with PostGIS Using QGIS
+    * [Work with PostGIS Using QGIS](https://github.com/interactivevislab/GeoTempPlugins/wiki/Work-with-PostGIS-Using-QGIS)
   * [Publications](https://github.com/interactivevislab/GeoTempPlugins/wiki/Publications)
