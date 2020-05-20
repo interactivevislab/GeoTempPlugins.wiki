@@ -1,17 +1,17 @@
-### Инструкции по работе с базой PostGIS при помощи QGis
-1. Установите QGIS Desktop (LTS-версию) и PGAdmin (устанавливается вместе с PostgreSQL) в случае установки сервера, проверьте, что при установке выбран модуль PostGIS.
-2. Создайте новую базу данных (или можете использовать существующую)
-2.1. В окне Browser раскройте пункты Servers и PostgreSQL 11 (если они свёрнуты)
-2.2. В окне Browser выберите правой кнопкой строку Databases и нажите Create->Database
+### Instructions for Working with PostGIS Database Using QGis
+1. Install QGIS Desktop (LTS version) and PGAdmin (installed alongside with PostgreSQL) in case of server installation. Make sure to select PostGIS module during installation process.
+2. Create a new database (of you can use the existing one).
+2.1. In Browser window expand Servers and PostgreSQL 11 nodes (in case if these are collapsed).
+2.2. In Browser window select Databases line by right clicking and choose Create->Database.
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/Create%20Database.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/CreateDatabase%202.png)
-2.3. Включите поддержку PostGIS (как это сделать, можно прочитать в официальном гайде — https://postgis.net/install/ — возможно, потребуется убрать строчку про `CREATE EXTENSION postgis_raster;`)
-3. Откройте QGIS Desktop. Создайте или загрузите геопривязанный слой мультиполигонов (для примера можно взять слой TestTable.shp, лежащий в папке Documents/Instruction).
+2.3. Enable PostGIS support (an offitial guide how to do it — https://postgis.net/install/ — likely, a line about `CREATE EXTENSION postgis_raster;` should be removed)
+3. Open QGIS Desktop. Create or load georeferenced multipolygon layer (you can take TestTable.shp layer as an example. It is located in Documents/Instruction folder).
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/CreateLayer.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/CreateLayer2.png)
-4. В панели Browser в QGIS нажмите правой кнопкой на пункт PostGIS, выберите New Connection.
+4. In Browser panel in QGIS right click on PostGIS node, then choose New Connection.
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/ConnectDatabase1.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/ConnectDatabase2.png)
-5. Перетащите необходимый слой из панели Layers на появившийся внутри свитка PostGis объект с вашим подключением. (может потребоваться ввести логин и пароль пользователя от базы, например, логин и пароль суперпользователя, которые вы указали при установке PostgreSQL)
+5. Drag required layer from Layers panel to an object with your connection inside PostGis node. (Login and Password of a database user can be requested. An example can be a superuser stated during PostgreSQL installation.)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/AddLayer.png)
-6. Теперь можно использовать данные из этого слоя при работе с базой данных.
+6. Now you can use the layer data when working with database.
