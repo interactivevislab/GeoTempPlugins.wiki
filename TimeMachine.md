@@ -1,19 +1,19 @@
-Программный комплекс демонстрирует стек технологий моделирования городских объектов и процессов, работающих в единой экосистеме цифровой пространственно-временной модели территории на примере трёхвековой истории острова Котлин и города Кронштадта.
+The program complex demonstrates the stack of urban objects modelling technologies that work in one ecosystem of digital time-spatial model of the territory in a case of a three century length historical period of Kotlin island and Kronshtadt town.
 
-Интерактивное приложение-демонстратор позволяет визуализировать в динамике непрерывно изменяющиеся данные, описывающие природные и антропогенные пространства и объекты в любой момент временной шкалы с 1703 до 2020 года. Помимо геоданных, описывающих современность, полученных из государственных систем и открытых данных, были восстановлены и оцифрованы исторические сведения об утраченных объектах. При помощи технологий искусственного интеллекта были сгенерированы синтетические данные о застройке ранних периодов развития города, для которых не сохранилось достоверных сведений о конкретных зданиях и деталях планировочной структуры. В интерактивном приложении реализованы инструменты процедурной генерации реального времени, дополняющие цифровую модель территории детализированными объектами и поведенческими мультиагентными моделями.
+An interactive demonstration application allows dynamic data visualization of natural and anthropogenic territories and objects at a given time between 1703 and 2020 years. Contemporary data was gathered from open sources and state systems. Historical data was gathered by recreation and digitization of information about lost objects. However, the historical data was still incomplete to recreate more or less realistic appearance of the early urban territory development. An artificial intelligence technologies were used to generate synthetic data for such urbanization process. Implemented within the interactive application real-time procedural generation instruments were used to extend the ditital model with detailed objects and behavioral multi-agent models.
 
-Cистемные требования к приложению:
+System requirements:
 
-| Минимальные  | Рекомендуемые |
+| Minimal | Recommended |
 | ------------- | ------------- |
 | Intel Core i7-6800K 3.40 GHz | Intel Core i9-9900K 3.60 GHz  |
 | NVIDIA GeForceGTX 1070 | NVIDIA GeForceGTX 2080ti |
 | 16 GB ОЗУ | 32 GB ОЗУ |
 | SSD | SSD |
 
-Ссылка на актуальную пре-альфа версию: [https://yadi.sk/d/qV7SWxEcT3ocTw](https://yadi.sk/d/qV7SWxEcT3ocTw)
+A link to actual pre-alpha version: [https://yadi.sk/d/qV7SWxEcT3ocTw](https://yadi.sk/d/qV7SWxEcT3ocTw)
 
-Пожелания и предложения, а также сообщения об ошибках Вы можете присылать на - timemachineitmo@gmail.com
+Send your suggestions and bug reports via e-mail - timemachineitmo@gmail.com
 
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/TM/1.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/TM/2.png)
