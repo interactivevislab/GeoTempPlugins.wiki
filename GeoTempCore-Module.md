@@ -15,10 +15,10 @@ The type also contains Также этот тип содержит функци�
 * Функция **Cleanup** удаляет совпадающие или слишком близкие (отстоящие друг от друга менее чем на пять сантиметров) точки.
 * Функция **RemoveCollinear** удаляет точки, лежащие на одной прямой или близко к таковой на основе векторного произведения. При этом в параметре **threshold** хранится пороговое значение векторного произведения, определяющее, какие точки удалять, а какие нет.
 
-### Описание типа FPostgisLinesData
-Будет добавлено позже
-### Описание типа FPostgisContourData
-Тип PostgisContourData, описывает структуру, содержащую информацию о полигоне (или мультиполигоне). Он содержит следующие поля:
+### FPostgisLinesData Type Description
+Will be added later
+### FPostgisContourData Type Description
+PostgisContourData type describes a structure that contains information about polygon (or multipolygon). The type contains the following fields:
 * **Outer** — множество контуров внешних многоугольников мультиполигона
 * **Holes** — множество контуров внутренних многоугольников мультиполигона
 * **Tags** — словарь полей мультиполигона в строковом формате
