@@ -1,2 +1,2 @@
 GeoTempPostgis module is represented with only one **APostgisReader** class (derived from **AActor**).
-The class contains fields and functions necessary for connection to PostGIS  database. The functions' description can be found in [Работа с модулем GeoTempPostgis](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%BC-GeoTempPostgis) manual.
+The class contains fields and functions necessary for connection to PostGIS  database. The functions' description can be found in [Work with GeoTempPostgis](https://github.com/interactivevislab/GeoTempPlugins/wiki/Work-with-GeoTempPostgis) manual.
