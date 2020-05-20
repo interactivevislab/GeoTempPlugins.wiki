@@ -1,33 +1,33 @@
 # Common Description
-Представленный в этом репозитории фреймворк предназначен для того, чтобы вывести на новый уровень комплексную визуализацию городских данных. Модульная структура фреймворка позволяет эффективно организовать загрузку данных из различных источников и форматов, объединить их в слои для визуализации, и создать комплексный демонстратор, позволяющий отобразить динамику изменения городской территории за произвольный период времени — от девелопмента нового микрорайона до многовековой исторической ретроспективы целого города.
-Фреймворк поддерживает визуализацию и обновление в реальном времени следующих объектов:
-* застройки; 
-* улично-дорожной сети; 
-* общих черт ландшафта (контуры водоёмов);
-* функционального зонирования; 
-* растительности (леса и парки) и других небольших объектов.
+The presented framework is determined to inmprove urban data complex visualization. The framework has a modular structure. This provides an way for effective data loading from multiple sources and in different formats and data combining in layers for visualization. Modular structure gives an opportunity to create a complex demonstrator to show urban territory dynamics during selected time period. A new microdistrict development or city retrostection can be examples of such dynamics.
+The framework supports visualization and real-time update of the next types of objects:
+* buildings; 
+* road network; 
+* common landscape contours (water bodies contours);
+* functional zones; 
+* foliage (forests and parks) and other small objects.
 
-Кроме того, расширения базовых модулей позволяют создать статические детализированные сцены с использованием 3д-моделей ключевых объектов и сгенерированных детализированных зданий на основе заданных пользователем наборов моделей.
+Moreover, base modules extentions allows to create detailed static scenes with 3D-models of key objects and generated detailed buildings based on sets of models provided by a user. 
 
-# Project structure
-Фреймворк состоит из нескольких модулей, разбитых на два независимых плагина к Unreal Engine 4. 
+# Project Structure
+The framework consists of several modules that are combined into two independent plugins for Unreal Engine 4. 
 
-Модули **BuildingLoader**, **Foliage**, **Roads**, **Landscape** и **Tiles**, составляющие плагин **GeoTempVis**, предоставляют готовые компоненты, которые можно использовать для визуализации различных слоёв данных:
+**BuildingLoader**, **Foliage**, **Roads**, **Landscape** и **Tiles** modules are presented in **GeoTempVis** plugin and provide ready-to-use components for visualization of different layers of data:
 
-Модуль **BuildingLoader** принимает полигоны, описывающие контура зданий, и преобразует их в объёмные текстурированные здания. При этом можно также применить дополнительные надстройки, позволяющие также подать на вход модулю геометрию коньков крыш (для визуализации старых зданий с покатыми крышами), или включить режим генерации детализированной застройки, собираемой из набора заранее заданных блоков.
+**BuildingLoader** module accepts building contours represented by polygons and converts them into volumetric textured buildings. Additional options allow to input roof edges geometry (for old buildings) and enable detailed buildings generation that uses a preset of models for building parts.
 
-Модуль **Foliage** позволяет загрузить геопривязанные полигоны, отмечающие зоны генерации растительности, такой как деревья и кустарники, и других объектов, которыми требуется заполнить большие площади. При этом полигоны могут содержать информацию о времени существования зоны, что позволяет динамически обновлять зоны растительности в сцене. 
+**Foliage** module allows loading georeferenced polygons that represents foliage generation zones such as trees, bushes and other objects that can cover large areas in multiple instances. These polygon can contain information about zone time existence that can be used for real-time updates of zones on a scene.
 
-Модуль **Roads** визуализирует дорожную сеть, позволяя отображать количество полос дорожных участков и их материал.
+**Roads** modules provides visualization of road network including the number of lines and road coverage material.
 
-Модули **Tiles** и **Landscape** предлагают два альтернативных подхода к отображению ландшафта. Модуль **Tiles** позволяет загрузить картографическую подложку с OpenStreetMap или другого тайлового источника, а модуль **Landscape** — отобразить полигоны водоёмов и функциональных зон на объёмном ландшафте.
+**Tiles** и **Landscape** modules предлагают два альтернативных подхода к отображению ландшафта. Модуль **Tiles** позволяет загрузить картографическую подложку с OpenStreetMap или другого тайлового источника, а модуль **Landscape** — отобразить полигоны водоёмов и функциональных зон на объёмном ландшафте.
 
 В то же время, модули **Core**, **MaskGenerator**, **JSON**, **OSM** и **Postgis**, составляющие плагин **GeoTempCore**, предоставляют инструментарий для загрузки, преобразования и подготовки данных для использования в основных слоях или создания новых представлений данных.
 
 Модули **JSON**, **OSM** и **Postgis** служат для загрузки данных из форматов _.json_, _OSM xml_ и из _PostGIS_-базы данных соответственно, и для дальнейшего преобразования этих данных в типы, используемые основными модулями. Модуль Core содержит основные типы данных структуры и функции геопроцессинга. Наконец, модуль MaskGenerator позволяет создавать растровые карты на основе полигонов. Такие маски используются для визуализации ландшафта и функционального зонирования модулем **Landscape**.
 
 # Usage Example
-Данный фреймворк был использован для разработки интерактивного приложения-демонстратора - [TimeMachine](https://github.com/interactivevislab/GeoTempPlugins/wiki/TimeMachine).
+Current framework was used in development of an interactive demonstration application - [TimeMachine](https://github.com/interactivevislab/GeoTempPlugins/wiki/TimeMachine).
 
 # Publications
-[Publications](https://github.com/interactivevislab/GeoTempPlugins/wiki/Publications)
+[List of Publications](https://github.com/interactivevislab/GeoTempPlugins/wiki/Publications)
