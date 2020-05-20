@@ -10,8 +10,8 @@
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/blank%20proj.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/CPP%20project.png)
 2. Copy repository contents into Plugins folder in the project's root folder (Create the Plugins folder in case it is not present).
-3. Right click on [ProjectName].uproject file and choose "Generate Visual Studio Project Files" option.
+3. Right click on [ProjectName].uproject file and choose "Generate Visual Studio project Files" option.
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/Generate%20VS%20proj%20files.png)
-4. Open [ProjectName].sln file using Visual Studio and set [ProjectName] as a StartUpProject 
+4. Open [ProjectName].sln file using Visual Studio and set [ProjectName] as a StartUp Project 
 5. Build the solution.
 6. Run the project.
