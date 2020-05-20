@@ -30,7 +30,7 @@
     * Work with GeoTempPostgis
     * To be updated...
   * User Manuals
-    * [Загрузка части города](https://github.com/interactivevislab/GeoTempPlugins/wiki/Руководства-по-пользованию.-Загрузка-части-города.)
+    * [Loading a Part of a City](https://github.com/interactivevislab/GeoTempPlugins/wiki/Usage-Manual.-Loading-a-Part-of-a-City.)
   * Additional Manuals
     * Work with PostGIS Using QGIS
   * [Publications](https://github.com/interactivevislab/GeoTempPlugins/wiki/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8)
