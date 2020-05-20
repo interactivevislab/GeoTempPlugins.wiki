@@ -25,7 +25,7 @@
       * GeoTempPostgis
     * GeoTempVis Plugin
       * To be updated...
-  * Getting Started
+  * [Getting Started](https://github.com/interactivevislab/GeoTempPlugins/wiki/Getting-Started)
   * Manuals by Modules
     * Work with GeoTempPostgis
     * To be updated...
