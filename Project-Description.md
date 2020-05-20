@@ -25,7 +25,7 @@ The framework consists of several modules that are combined into two independent
 **Core**, **MaskGenerator**, **JSON**, **OSM** и **Postgis** modules in **GeoTempCore** plugin provide instruments for loading, convertion and preparation of data that can be used in base layers or creation of new data.
 
 **JSON**, **OSM** и **Postgis** modules serve for lodaing data from _.json_, _OSM xml_ and _PostGIS_- databse respectively 
- and following data convertion. Converted data is then used by core modules. Модуль Core module contains common data types and geoprocession functions. Finally, MaskGenerator module allow creation of raster maps based on polygons. These maps are used by **Landscape** module in landscape visualization and functional zoning.
+ and following data convertion. Converted data is then used by core modules. Core module contains common data types and geoprocession functions. Finally, MaskGenerator module allow creation of raster maps based on polygons. These maps are used by **Landscape** module in landscape visualization and functional zoning.
 
 # Usage Example
 Current framework was used in development of an interactive demonstration application - [TimeMachine](https://github.com/interactivevislab/GeoTempPlugins/wiki/TimeMachine).
