@@ -20,7 +20,7 @@
   * [Project Description](https://github.com/interactivevislab/GeoTempPlugins/wiki/Project-Description)
     * [TimeMachine](https://github.com/interactivevislab/GeoTempPlugins/wiki/TimeMachine)
   * Plugins and Submodules
-    * GeoTempCore Plugin
+    * [GeoTempCore Plugin](https://github.com/interactivevislab/GeoTempPlugins/wiki/GeoTempCore-Plugin)
       * GeoTempCore Module
       * GeoTempPostgis Module
     * GeoTempVis Plugin
