@@ -1,5 +1,5 @@
-Плагин GeoTempVis содержит готовые компоненты, которые можно использовать для визуализации различных слоёв данных.
-Он состоит их следующих модулей:
+GeoTempVis plugin contains ready-to-use components for visualization of different layers of data.
+The plugin consists of the following modules:
 - BuildingLoader;
 - Foliage;
 - Roads;
