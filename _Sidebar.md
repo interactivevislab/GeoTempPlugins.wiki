@@ -27,7 +27,7 @@
       * To be updated...
   * [Getting Started](https://github.com/interactivevislab/GeoTempPlugins/wiki/Getting-Started)
   * Manuals by Modules
-    * Work with GeoTempPostgis
+    * [Work with GeoTempPostgis](https://github.com/interactivevislab/GeoTempPlugins/wiki/Work-with-GeoTempPostgis)
     * To be updated...
   * User Manuals
     * [Loading a Part of a City](https://github.com/interactivevislab/GeoTempPlugins/wiki/Usage-Manual.-Loading-a-Part-of-a-City.)
