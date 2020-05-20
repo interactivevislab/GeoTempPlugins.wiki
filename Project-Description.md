@@ -20,11 +20,12 @@ The framework consists of several modules that are combined into two independent
 
 **Roads** modules provides visualization of road network including the number of lines and road coverage material.
 
-**Tiles** и **Landscape** modules предлагают два альтернативных подхода к отображению ландшафта. Модуль **Tiles** позволяет загрузить картографическую подложку с OpenStreetMap или другого тайлового источника, а модуль **Landscape** — отобразить полигоны водоёмов и функциональных зон на объёмном ландшафте.
+**Tiles** и **Landscape** modules provide two alternatime methods for landscape representation. **Tiles** module loads cartographic substrate from OpenStreetMap or other source of tiled data. **Landscape** module displays water and functional zone polygons on a volumetric landscape.
 
-В то же время, модули **Core**, **MaskGenerator**, **JSON**, **OSM** и **Postgis**, составляющие плагин **GeoTempCore**, предоставляют инструментарий для загрузки, преобразования и подготовки данных для использования в основных слоях или создания новых представлений данных.
+**Core**, **MaskGenerator**, **JSON**, **OSM** и **Postgis** modules in **GeoTempCore** plugin provide instruments for loading, convertion and preparation of data that can be used in base layers or creation of new data.
 
-Модули **JSON**, **OSM** и **Postgis** служат для загрузки данных из форматов _.json_, _OSM xml_ и из _PostGIS_-базы данных соответственно, и для дальнейшего преобразования этих данных в типы, используемые основными модулями. Модуль Core содержит основные типы данных структуры и функции геопроцессинга. Наконец, модуль MaskGenerator позволяет создавать растровые карты на основе полигонов. Такие маски используются для визуализации ландшафта и функционального зонирования модулем **Landscape**.
+**JSON**, **OSM** и **Postgis** modules serve for lodaing data from _.json_, _OSM xml_ and _PostGIS_- databse respectively 
+ and following data convertion. Converted data is then used by core modules. Модуль Core module contains common data types and geoprocession functions. Finally, MaskGenerator module allow creation of raster maps based on polygons. These maps are used by **Landscape** module in landscape visualization and functional zoning.
 
 # Usage Example
 Current framework was used in development of an interactive demonstration application - [TimeMachine](https://github.com/interactivevislab/GeoTempPlugins/wiki/TimeMachine).
