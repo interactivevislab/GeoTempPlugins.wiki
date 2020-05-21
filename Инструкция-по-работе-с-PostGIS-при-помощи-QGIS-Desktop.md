@@ -13,5 +13,6 @@
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/ConnectDatabase1.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/ConnectDatabase2.png)
 5. Перетащите необходимый слой из панели Layers на появившийся внутри свитка PostGis объект с вашим подключением. (может потребоваться ввести логин и пароль пользователя от базы, например, логин и пароль суперпользователя, которые вы указали при установке PostgreSQL)
+
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/AddLayer.png)
 6. Теперь можно использовать данные из этого слоя при работе с базой данных.
