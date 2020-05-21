@@ -1,3 +1,3 @@
-A set o publications dedicated to the framework and projects that were created with it:
+A list of publications dedicated to the framework and projects that were created with it:
 * _Golubev K., Fedorov V., Zagarskikh A.S., Karsakov A., Kudinov S._ Towards an automated pipeline for visualization of complex spatiotemporal urban data _(in press)_ // CEUR Workshop Proceedings, 2020
 * _Fedorov V., Golubev K., Shcherbak B., Zagarskikh A.S., Karsakov A._ Method of Large-scale Forest Dynamics Visualization in Real-time using Multi-layered Texture Masks _(in press)_ // CEUR Workshop Proceedings, 2020
