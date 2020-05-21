@@ -13,7 +13,6 @@
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/ConnectDatabase1.png)
 ![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/ConnectDatabase2.png)
 5. Drag required layer from Layers panel to an object with your connection inside PostGis node. (Login and Password of a database user can be requested. An example can be a superuser stated during PostgreSQL installation.)
-
-![](https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/AddLayer.png)
-
+![]
+(https://raw.githubusercontent.com/interactivevislab/GeoTempPlugins/master/Documents/Instruction/Images/AddLayer.png)
 6. Now you can use the layer data when working with database.
